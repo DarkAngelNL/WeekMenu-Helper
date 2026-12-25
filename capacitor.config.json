@@ -1,0 +1,8 @@
+{
+  "appId": "nl.weekmenuhelper.app",
+  "appName": "WeekMenu Helper",
+  "webDir": "www",
+  "server": {
+    "androidScheme": "https"
+  }
+}
