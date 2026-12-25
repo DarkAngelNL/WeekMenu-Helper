@@ -1,0 +1,17 @@
+{
+  "name": "WeekMenu Helper",
+  "short_name": "WeekMenu",
+  "start_url": "./",
+  "display": "standalone",
+  "background_color": "#F7F5F0",
+  "theme_color": "#5F7A68",
+  "description": "Gratis, reclamevrije app voor weekmenu's, recepten, supermarktfiltering en slimme boodschappenlijsten.",
+  "icons": [
+    {
+      "src": "./icon.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "any maskable"
+    }
+  ]
+}
