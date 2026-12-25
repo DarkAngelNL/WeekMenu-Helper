@@ -1,23 +1,23 @@
-# WeekMenu Helper v6.15 — Android APK Project (Capacitor)
+WeekMenu Helper
 
-Dit project verpakt de volledige WeekMenu Helper app (9 hoofdcategorieën, 24 subcategorieën, 28 supermarkten, 16 recepten, voorraad-check pop-up, boodschappenlijst en kookmodus) als **échte Android-app** via Capacitor.
+Waarom dit project bestaat
 
-## Route 1: Zonder iets te installeren (GitHub Actions — snelst)
-1. Maak een gratis repository aan op **GitHub**.
-2. Upload alle bestanden en mappen uit dit ZIP-pakket (inclusief de verborgen map `.github/workflows/build-apk.yml`) naar je repository.
-3. Ga op GitHub naar het tabblad **Actions** → klik op **Build Android APK** → **Run workflow** (of wacht tot de automatische run bij push klaar is).
-4. Zodra de build groen is (~2 minuten), download je onder **Artifacts** het bestand **`WeekMenu-Helper-debug.apk`**.
-5. Zet de `.apk` op je Android-telefoon, tik erop en sta *Installeren van onbekende bronnen* toe.
+WeekMenu Helper is gemaakt omdat het dagelijks plannen van maaltijden en boodschappen vaak onnodig omslachtig is. Dit project bundelt een gratis, reclamevrije app voor weekmenu's, recepten en boodschappenlijsten in een rustige omgeving (met een Warm Linnen-kleurenpalet en kookmodus) waarin een account, registratie of wachtwoord nooit verplicht is.
 
-## Route 2: Lokaal op je eigen pc (Android Studio)
-Zorg dat **Node.js (LTS)** en **Android Studio** zijn geïnstalleerd:
-```bash
-npm install
-npx cap add android
-npx cap sync android
-npx cap open android
-```
-In Android Studio: **Build → Build Bundle(s) / APK(s) → Build APK(s)**.
+De app is afgestemd op het echte dagelijks leven in Nederland:
 
-## Later naar de Google Play Store
-In Android Studio kies je **Build → Generate Signed Bundle / APK → Android App Bundle (`.aab`)** in plaats van `.apk`. Dat `.aab`-bestand upload je in de Google Play Console (eenmalig $25).
+Niet elke stad of dorp heeft dezelfde winkels, daarom is er ondersteuning voor 28 supermarktketens en bezorgdiensten met postcode- en straalinstellingen.
+Porties schalen mee met het gezin (inclusief optionele lengte- en gewichtsfactor), gekoppeld aan een budgetcheck.
+Met de voorraad-check pop-up vink je aan wat je al in huis hebt, zodat die producten direct van de boodschappenlijst en het geschatte totaalbedrag worden afgetrokken.
+Je data blijft lokaal op het apparaat, met JSON-export en -import en ruimte voor back-ups/beheer in een eigen thuisomgeving.
+
+Belangrijkste onderdelen in de app
+
+9 hoofdcategorieën & 24 subcategorieën: Ontbijt, Lunch, Avondeten, Snacks & tussendoortjes, Borrel & hapjes, Bakkerij & banket, Toetjes & desserts, Snoep & chocolade en Dranken.
+Recepten & acties/aanbiedingen in de app: Alle recepten, richtprijzen en acties/aanbiedingen per winkel zitten in de app zelf (`www/data/catalog.json`) en worden direct getoond op de tabbladen Recepten en Acties.
+Filters & voorraad-check: Filteren op ingrediënten, keukenapparatuur en allergie-/dieettags, plus een voorraad-check voor de boodschappenlijst.
+Kookmodus & back-up: Donker thema voor in de keuken en lokale back-up/herstel via JSON.
+
+Disclaimer
+
+Filters voor allergieën en diëten helpen bij het zoeken, maar zijn geen medische garantie tegen kruisbesmetting, verborgen sporen of onjuiste etikettering.
